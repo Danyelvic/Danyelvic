@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Danyel Victor 👋
 
-<!--
-**Danyelvic/Danyelvic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas**, em transição da portaria para a área de tecnologia. Trabalho como controlador de acesso e uso programação para resolver problemas reais do meu dia a dia.
 
-Here are some ideas to get you started:
+## O que estou aprendendo
+- Python e automação
+- Suporte técnico e fundamentos de TI
+- Automação predial e segurança eletrônica
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+- **Portaria Digital** — automação do registro de visitantes e liberação de encomendas na portaria
+- **Programador de Desligamento para Windows** — aplicativo em Python/Tkinter para agendar o desligamento do computador
+- **Controle de bombas do condomínio** — registro de eventos e relatórios de funcionamento
+
+Uso IA como ferramenta de estudo e apoio no desenvolvimento, revisando e entendendo o código que coloco nos meus projetos.
+
+📍 Londrina, Paraná
+🎯 Buscando minha primeira oportunidade em suporte técnico/TI
